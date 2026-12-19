@@ -1,0 +1,422 @@
+/* =========================================
+   موقع سياحة كلميم - ملف التنسيق المشترك
+   ========================================= */
+ 
+:root {
+  --sand: #f4e4c1;
+  --sand-light: #fbf4e2;
+  --orange: #d2691e;
+  --orange-dark: #b3560f;
+  --indigo: #1f3a5f;
+  --indigo-dark: #152a47;
+  --white: #ffffff;
+  --text: #2b2b2b;
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+ 
+/* ---------- إعادة ضبط أساسية ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+html {
+  scroll-behavior: smooth;
+}
+ 
+body {
+  font-family: "Cairo", "Tajawal", Arial, sans-serif;
+  background-color: var(--sand-light);
+  color: var(--text);
+  line-height: 1.8;
+}
+ 
+img {
+  max-width: 100%;
+  display: block;
+}
+ 
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ 
+ul {
+  list-style: none;
+}
+ 
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+ 
+/* ---------- الرأس والقائمة ---------- */
+.site-header {
+  background-color: var(--indigo);
+  color: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+ 
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-block: 12px;
+}
+ 
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--sand);
+}
+ 
+.site-header nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+ 
+.site-header nav a {
+  display: block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+}
+ 
+.site-header nav a:hover,
+.site-header nav a.active {
+  background-color: var(--orange);
+}
+ 
+/* ---------- الواجهة الرئيسية (Hero) ---------- */
+.hero {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  padding: 60px 20px;
+  /* لإضافة صورة: غيّر السطر التالي إلى
+     linear-gradient(rgba(31,58,95,.65), rgba(210,105,30,.55)), url("images/hero.jpg") */
+  background: linear-gradient(135deg, var(--indigo) 0%, var(--orange) 100%);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+ 
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  margin-bottom: 10px;
+}
+ 
+.hero p {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+ 
+.page-banner {
+  background: linear-gradient(135deg, var(--indigo) 0%, var(--orange) 100%);
+  color: var(--white);
+  text-align: center;
+  padding: 50px 20px;
+}
+ 
+.page-banner h1 {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+ 
+/* ---------- الأزرار ---------- */
+.btn {
+  display: inline-block;
+  background-color: var(--sand);
+  color: var(--indigo-dark);
+  font-weight: 700;
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: transform 0.3s, background-color 0.3s;
+}
+ 
+.btn:hover {
+  background-color: var(--white);
+  transform: translateY(-3px);
+}
+ 
+.btn-orange {
+  background-color: var(--orange);
+  color: var(--white);
+}
+ 
+.btn-orange:hover {
+  background-color: var(--orange-dark);
+  color: var(--white);
+}
+ 
+/* ---------- الأقسام ---------- */
+.section {
+  padding-block: 55px;
+}
+ 
+.section.alt {
+  background-color: var(--sand);
+}
+ 
+.section-title {
+  text-align: center;
+  color: var(--indigo);
+  font-size: 1.9rem;
+  margin-bottom: 8px;
+}
+ 
+.section-sub {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 35px;
+  color: #555;
+}
+ 
+/* ---------- شبكة البطاقات (Grid) ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+ 
+.card {
+  background-color: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+ 
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.2);
+}
+ 
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+ 
+.card-body {
+  padding: 18px;
+}
+ 
+.card-body h3 {
+  color: var(--indigo);
+  margin-bottom: 6px;
+}
+ 
+.card-body p {
+  font-size: 0.95rem;
+  color: #444;
+}
+ 
+.tag {
+  display: inline-block;
+  background-color: var(--sand);
+  color: var(--orange-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 2px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+ 
+/* ---------- لماذا كلميم (Flexbox) ---------- */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+ 
+.feature {
+  flex: 1 1 220px;
+  text-align: center;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  padding: 25px 18px;
+  box-shadow: var(--shadow);
+}
+ 
+.feature .icon {
+  font-size: 2.4rem;
+}
+ 
+.feature h3 {
+  color: var(--orange-dark);
+  margin-block: 6px;
+}
+ 
+/* ---------- نصيحة المسافر ---------- */
+.tip {
+  background-color: var(--white);
+  border-inline-start: 6px solid var(--orange);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin-top: 30px;
+  box-shadow: var(--shadow);
+}
+ 
+.tip strong {
+  color: var(--orange-dark);
+}
+ 
+/* ---------- صفحة تحتوي نصاً وصورة ---------- */
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+ 
+.split > * {
+  flex: 1 1 320px;
+}
+ 
+.split img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+ 
+.split h2 {
+  color: var(--indigo);
+  margin-bottom: 8px;
+}
+ 
+/* ---------- الجداول ---------- */
+.table-wrap {
+  overflow-x: auto;
+}
+ 
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+ 
+th,
+td {
+  padding: 14px;
+  text-align: right;
+  border-bottom: 1px solid #eee;
+}
+ 
+th {
+  background-color: var(--indigo);
+  color: var(--white);
+}
+ 
+tr:hover td {
+  background-color: var(--sand-light);
+}
+ 
+/* ---------- نموذج الاتصال ---------- */
+.contact-box {
+  max-width: 650px;
+  margin-inline: auto;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+ 
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+ 
+label {
+  font-weight: 700;
+  color: var(--indigo);
+  margin-top: 8px;
+}
+ 
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 11px 14px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  transition: border-color 0.3s;
+}
+ 
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--orange);
+}
+ 
+textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+ 
+form .btn {
+  margin-top: 18px;
+}
+ 
+/* ---------- التذييل ---------- */
+.site-footer {
+  background-color: var(--indigo-dark);
+  color: var(--sand);
+  text-align: center;
+  padding: 28px 20px;
+}
+ 
+.site-footer p + p {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+ 
+/* ---------- التجاوب مع الشاشات الصغيرة ---------- */
+@media (max-width: 768px) {
+  .nav-wrap {
+    flex-direction: column;
+  }
+ 
+  .site-header nav ul {
+    justify-content: center;
+  }
+ 
+  .hero {
+    background-attachment: scroll;
+    min-height: 60vh;
+  }
+ 
+  .section {
+    padding-block: 40px;
+  }
+ 
+  .contact-box {
+    padding: 20px;
+  }
+}
+

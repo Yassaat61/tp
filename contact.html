@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل معنا لتخطيط رحلتك إلى كلميم.">
+  <title>اتصل بنا - كلميم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">🐪 كلميم</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="destinations.html">الوجهات</a></li>
+          <li><a href="culture.html">الثقافة</a></li>
+          <li><a href="activities.html">الأنشطة</a></li>
+          <li><a href="practical.html">معلومات عملية</a></li>
+          <li><a class="active" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+ 
+  <main>
+    <section class="page-banner">
+      <h1>اتصل بنا</h1>
+      <p>نساعدك في تخطيط رحلتك إلى كلميم</p>
+    </section>
+ 
+    <section class="section">
+      <div class="container">
+        <div class="contact-box">
+          <form action="#" method="post">
+ 
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" name="name" placeholder="اكتب اسمك" required>
+ 
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+ 
+            <label for="subject">موضوع الرسالة</label>
+            <select id="subject" name="subject">
+              <option value="info">طلب معلومات</option>
+              <option value="trip">تنظيم رحلة</option>
+              <option value="stay">الإقامة</option>
+              <option value="other">أخرى</option>
+            </select>
+ 
+            <label for="message">رسالتك</label>
+            <textarea id="message" name="message" placeholder="اكتب رسالتك هنا..." required></textarea>
+ 
+            <button type="submit" class="btn btn-orange">إرسال</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+ 
+  <footer class="site-footer">
+    <p>© 2026 سياحة كلميم - جميع الحقوق محفوظة</p>
+    <p>مشروع تعليمي في HTML و CSS</p>
+  </footer>
+ 
+</body>
+</html>
+ 
