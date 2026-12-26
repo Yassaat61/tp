@@ -152,4 +152,13 @@ label + input {
     border: 2px solid green;
 }
 
+span, code {
+ display: block;
+ margin: 6px 0;
+}
+p ~ span {
+ color: red;
+}
+
+
 
