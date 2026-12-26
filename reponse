@@ -1,0 +1,3 @@
+sp01:
+1_Le sélecteur * cible tous les éléments, y compris button et input, qui n'héritent pas automatiquement de la police de la page.
+2_La couleur mise sur body est héritée par les titres, les paragraphes et la liste. Le bouton et le champ gardent leur couleur par défaut.
