@@ -1,0 +1,34 @@
+/* Largeur des paragraphes */
+p {
+    width: 420px;
+}
+
+/* 1er paragraphe */
+p:first-of-type {
+    background-color: #0b6fbf;
+    color: white;
+}
+
+/* 2e et 4e paragraphes */
+p:nth-of-type(2),
+p:nth-of-type(4) {
+    background-color: #e6f2ff;
+}
+
+/* Avant-dernier paragraphe */
+p:nth-last-of-type(2) {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Paragraphe vide */
+p:empty {
+    height: 18px;
+    border: 2px solid orange;
+}
+
+/* Tout ce qui n'est pas un p (dans la div) */
+div > :not(p) {
+    color: #1e8449;
+    font-style: italic;
+}
