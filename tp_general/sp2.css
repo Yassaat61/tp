@@ -1,0 +1,48 @@
+table {
+    border-collapse: collapse;
+    width: 420px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+/* 2. Une ligne sur deux colorée */
+tr:nth-child(even) {
+    background-color: #e6f2ff;
+}
+
+/* 1. Ligne des titres */
+tr:first-child {
+    background-color: #0b6fbf;
+    color: white;
+}
+
+/* 3. Dernière colonne (réserve) */
+td:last-child {
+    color: #0b4f8a;
+    font-weight: bold;
+}
+
+/* 3. Ligne du total */
+tr:last-child {
+    background-color: #ffe08a;
+    font-weight: bold;
+    border-top: 3px solid black;
+}
+
+/* 4. Donnée manquante */
+td:empty {
+    background-color: #ffcccc;
+    border: 3px solid red;
+}
+
+/* 5. Alerte seule dans sa liste */
+li:only-child {
+    width: 390px;
+    padding: 8px;
+    border: 2px solid red;
+    color: red;
+    font-weight: bold;
+}
